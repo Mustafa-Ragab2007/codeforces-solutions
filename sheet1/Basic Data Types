@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    // int, long long, char, float and double
+    int n1;
+    long long n2;
+    char ch;
+    float n3;
+    double n4;
+    cin>>n1>>n2>>ch>>n3>>n4;
+    cout<<endl<<n1<<endl<<n2<<endl<<ch<<endl<<n3<<endl<<n4;
+    return 0;
+}
